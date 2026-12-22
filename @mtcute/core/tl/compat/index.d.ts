@@ -23,6 +23,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     owner_address: flags.2?string
      *     gift_address: flags.3?string
@@ -224,6 +229,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     gift_address: flags.3?string
      *     resell_amount: flags.4?Vector<StarsAmount>
@@ -270,6 +280,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      * Removed arguments: theme_emoticon, premium_gifts
      */
     interface RawUserFull_layer199 {
@@ -292,7 +303,7 @@ export declare namespace tlCompat {
         botCanManageEmojiStatus?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -533,6 +544,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      * Removed arguments: theme_emoticon
      */
     interface RawUserFull_layer200 {
@@ -555,7 +567,7 @@ export declare namespace tlCompat {
         botCanManageEmojiStatus?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -593,6 +605,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     resell_amount: flags.4?Vector<StarsAmount>
      *     released_by: flags.5?Peer
@@ -627,6 +644,7 @@ export declare namespace tlCompat {
      *     limited_per_user: flags.8?true
      *     peer_color_available: flags.10?true
      *     auction: flags.11?true
+     *     new: flags.14?true
      *     availability_resale: flags.4?long
      *     resell_min_stars: flags.4?long
      *     title: flags.5?string
@@ -932,6 +950,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     resell_amount: flags.4?Vector<StarsAmount>
      *     released_by: flags.5?Peer
@@ -968,6 +991,7 @@ export declare namespace tlCompat {
      *     limited_per_user: flags.8?true
      *     peer_color_available: flags.10?true
      *     auction: flags.11?true
+     *     new: flags.14?true
      *     released_by: flags.6?Peer
      *     per_user_total: flags.8?int
      *     per_user_remains: flags.8?int
@@ -1036,6 +1060,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      * Removed arguments: theme_emoticon
      */
     interface RawUserFull_layer209 {
@@ -1059,7 +1084,7 @@ export declare namespace tlCompat {
         displayGiftsButton?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -1097,6 +1122,7 @@ export declare namespace tlCompat {
      *     limited_per_user: flags.8?true
      *     peer_color_available: flags.10?true
      *     auction: flags.11?true
+     *     new: flags.14?true
      *     per_user_total: flags.8?int
      *     per_user_remains: flags.8?int
      *     locked_until_date: flags.9?int
@@ -1141,6 +1167,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      * Removed arguments: theme_emoticon
      */
     interface RawUserFull_layer210 {
@@ -1164,7 +1191,7 @@ export declare namespace tlCompat {
         displayGiftsButton?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -1265,6 +1292,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     resell_amount: flags.4?Vector<StarsAmount>
      *     value_amount: flags.8?long
@@ -1308,6 +1340,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      * Removed arguments: theme_emoticon
      */
     interface RawUserFull_layer211 {
@@ -1331,7 +1364,7 @@ export declare namespace tlCompat {
         displayGiftsButton?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -1448,6 +1481,11 @@ export declare namespace tlCompat {
      *     theme_available: flags.9?true
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     gift_id: long
      *     value_amount: flags.8?long
      *     value_currency: flags.8?string
@@ -1482,6 +1520,7 @@ export declare namespace tlCompat {
      * Added arguments:
      *     peer_color_available: flags.10?true
      *     auction: flags.11?true
+     *     new: flags.14?true
      *     locked_until_date: flags.9?int
      *     auction_slug: flags.11?string
      *     gifts_per_round: flags.11?int
@@ -1563,6 +1602,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      */
     interface RawUserFull_layer214 {
         _: 'userFull_layer214';
@@ -1585,7 +1625,7 @@ export declare namespace tlCompat {
         displayGiftsButton?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -1634,6 +1674,11 @@ export declare namespace tlCompat {
      * Added arguments:
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     value_usd_amount: flags.8?long
      *     peer_color: flags.11?PeerColor
      *     host_id: flags.12?Peer
@@ -1709,6 +1754,7 @@ export declare namespace tlCompat {
      * 
      * Added arguments:
      *     auction: flags.11?true
+     *     new: flags.14?true
      *     auction_slug: flags.11?string
      *     gifts_per_round: flags.11?int
      *     auction_start_date: flags.11?int
@@ -2006,6 +2052,11 @@ export declare namespace tlCompat {
      * Added arguments:
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     value_usd_amount: flags.8?long
      *     offer_min_stars: flags.13?int
      *     craft_chance_permille: flags.16?int
@@ -2039,6 +2090,7 @@ export declare namespace tlCompat {
      * Compared to the current schema, changes from this entry:
      * 
      * Added arguments:
+     *     new: flags.14?true
      *     auction_start_date: flags.11?int
      *     upgrade_variants: flags.12?int
      *     background: flags.13?StarGiftBackground
@@ -2175,6 +2227,11 @@ export declare namespace tlCompat {
      * Added arguments:
      *     burned: flags.14?true
      *     crafted: flags.15?true
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
      *     craft_chance_permille: flags.16?int
      */
     interface RawStarGiftUnique_layer221 {
@@ -2539,6 +2596,7 @@ export declare namespace tlCompat {
      *     bot_manager_id: flags2.25?int53
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      */
     interface RawUserFull_layer223 {
         _: 'userFull_layer223';
@@ -2563,7 +2621,7 @@ export declare namespace tlCompat {
         noforwardsPeerEnabled?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -3431,6 +3489,7 @@ export declare namespace tlCompat {
      * Added arguments:
      *     wallet_card: flags2.19?wallet.Card
      *     share_theme: flags2.27?ShareTheme
+     *     bot_profile_widget: flags2.28?BotProfileWidget
      */
     interface RawUserFull_layer231 {
         _: 'userFull_layer231';
@@ -3456,7 +3515,7 @@ export declare namespace tlCompat {
         unofficialSecurityRisk?: boolean;
         id: number;
         about?: string;
-        settings: tl.TypePeerSettings;
+        settings: tlCompat.TypePeerSettings;
         personalPhoto?: tl.TypePhoto;
         profilePhoto?: tl.TypePhoto;
         fallbackPhoto?: tl.TypePhoto;
@@ -3654,14 +3713,181 @@ export declare namespace tlCompat {
         todoItemId?: number;
         pollOption?: Uint8Array;
     }
+    /**
+     * Compared to the current schema, changes from this entry:
+     * 
+     * Added arguments:
+     *     bot_profile_widget: flags2.28?BotProfileWidget
+     */
+    interface RawUserFull_layer233 {
+        _: 'userFull_layer233';
+        blocked?: boolean;
+        phoneCallsAvailable?: boolean;
+        phoneCallsPrivate?: boolean;
+        canPinMessage?: boolean;
+        hasScheduled?: boolean;
+        videoCallsAvailable?: boolean;
+        voiceMessagesForbidden?: boolean;
+        translationsDisabled?: boolean;
+        storiesPinnedAvailable?: boolean;
+        blockedMyStoriesFrom?: boolean;
+        wallpaperOverridden?: boolean;
+        contactRequirePremium?: boolean;
+        readDatesPrivate?: boolean;
+        sponsoredEnabled?: boolean;
+        canViewRevenue?: boolean;
+        botCanManageEmojiStatus?: boolean;
+        displayGiftsButton?: boolean;
+        noforwardsMyEnabled?: boolean;
+        noforwardsPeerEnabled?: boolean;
+        unofficialSecurityRisk?: boolean;
+        id: number;
+        about?: string;
+        settings: tlCompat.TypePeerSettings;
+        personalPhoto?: tl.TypePhoto;
+        profilePhoto?: tl.TypePhoto;
+        fallbackPhoto?: tl.TypePhoto;
+        notifySettings: tl.TypePeerNotifySettings;
+        botInfo?: tl.TypeBotInfo;
+        pinnedMsgId?: number;
+        commonChatsCount: number;
+        folderId?: number;
+        ttlPeriod?: number;
+        theme?: tl.TypeChatTheme;
+        privateForwardName?: string;
+        botGroupAdminRights?: tl.TypeChatAdminRights;
+        botBroadcastAdminRights?: tl.TypeChatAdminRights;
+        wallpaper?: tl.TypeWallPaper;
+        stories?: tl.TypePeerStories;
+        businessWorkHours?: tl.TypeBusinessWorkHours;
+        businessLocation?: tl.TypeBusinessLocation;
+        businessGreetingMessage?: tl.TypeBusinessGreetingMessage;
+        businessAwayMessage?: tl.TypeBusinessAwayMessage;
+        businessIntro?: tl.TypeBusinessIntro;
+        birthday?: tl.TypeBirthday;
+        personalChannelId?: number;
+        personalChannelMessage?: number;
+        stargiftsCount?: number;
+        starrefProgram?: tl.TypeStarRefProgram;
+        botVerification?: tlCompat.TypeBotVerification;
+        sendPaidMessagesStars?: Long;
+        disallowedGifts?: tl.TypeDisallowedGiftsSettings;
+        starsRating?: tl.TypeStarsRating;
+        starsMyPendingRating?: tl.TypeStarsRating;
+        starsMyPendingRatingDate?: number;
+        mainTab?: tl.TypeProfileTab;
+        savedMusic?: tl.TypeDocument;
+        note?: tl.TypeTextWithEntities;
+        botManagerId?: number;
+        walletCard?: tl.wallet.TypeCard;
+        shareTheme?: tl.TypeShareTheme;
+    }
+    /**
+     * Compared to the current schema, changes from this entry:
+     * 
+     * Added arguments:
+     *     onchain_sale: flags.17?true
+     *     fixed_sale: flags.19?true
+     *     my_sale: flags.21?true
+     *     offer_min_amount: flags.18?long
+     *     fee_bps: flags.20?int
+     */
+    interface RawStarGiftUnique_layer233 {
+        _: 'starGiftUnique_layer233';
+        requirePremium?: boolean;
+        resaleTonOnly?: boolean;
+        themeAvailable?: boolean;
+        burned?: boolean;
+        crafted?: boolean;
+        id: Long;
+        giftId: Long;
+        title: string;
+        slug: string;
+        num: number;
+        ownerId?: tl.TypePeer;
+        ownerName?: string;
+        ownerAddress?: string;
+        attributes: tlCompat.TypeStarGiftAttribute[];
+        availabilityIssued: number;
+        availabilityTotal: number;
+        giftAddress?: string;
+        resellAmount?: tl.TypeStarsAmount[];
+        releasedBy?: tl.TypePeer;
+        valueAmount?: Long;
+        valueCurrency?: string;
+        valueUsdAmount?: Long;
+        themePeer?: tl.TypePeer;
+        peerColor?: tl.TypePeerColor;
+        hostId?: tl.TypePeer;
+        offerMinStars?: number;
+        craftChancePermille?: number;
+    }
+    /**
+     * Compared to the current schema, changes from this entry:
+     * 
+     * Added arguments:
+     *     flags: #
+     *     collapsed: flags.0?true
+     */
+    interface RawPageBlockBlockquoteBlocks_layer233 {
+        _: 'pageBlockBlockquoteBlocks_layer233';
+        blocks: tlCompat.TypePageBlock[];
+        caption: tl.TypeRichText;
+    }
+    /**
+     * Compared to the current schema, changes from this entry:
+     * 
+     * Added arguments:
+     *     spam: flags.21?true
+     *     bot_inviter_id: flags.19?int53
+     *     bot_owner_id: flags.20?int53
+     */
+    interface RawPeerSettings_layer233 {
+        _: 'peerSettings_layer233';
+        reportSpam?: boolean;
+        addContact?: boolean;
+        blockContact?: boolean;
+        shareContact?: boolean;
+        needContactsException?: boolean;
+        reportGeo?: boolean;
+        autoarchived?: boolean;
+        inviteMembers?: boolean;
+        requestChatBroadcast?: boolean;
+        businessBotPaused?: boolean;
+        businessBotCanReply?: boolean;
+        geoDistance?: number;
+        requestChatTitle?: string;
+        requestChatDate?: number;
+        businessBotId?: number;
+        businessBotManageUrl?: string;
+        chargePaidMessageStars?: Long;
+        registrationMonth?: string;
+        phoneCountry?: string;
+        nameChangeDate?: number;
+        photoChangeDate?: number;
+    }
+    /**
+     * Compared to the current schema, changes from this entry:
+     * 
+     * Added arguments:
+     *     onramp_provider_name: flags.2?string
+     */
+    interface RawMessageActionGramTransfer_layer233 {
+        _: 'messageActionGramTransfer_layer233';
+        commentEncrypted?: boolean;
+        amount: Long;
+        peerAddress: string;
+        transactionId: string;
+        comment?: string;
+    }
     interface RpcCallReturn {
     }
-    type TypeStarGift = tlCompat.RawStarGiftUnique_layer197 | tlCompat.RawStarGiftUnique_layer198 | tlCompat.RawStarGiftUnique_layer202 | tlCompat.RawStarGift_layer202 | tlCompat.RawStarGiftUnique_layer206 | tlCompat.RawStarGift_layer206 | tlCompat.RawStarGift_layer209 | tlCompat.RawStarGiftUnique_layer210 | tlCompat.RawStarGiftUnique_layer211 | tlCompat.RawStarGift_layer211 | tlCompat.RawStarGiftUnique_layer214 | tlCompat.RawStarGift_layer216 | tlCompat.RawStarGiftUnique_layer218 | tlCompat.RawStarGift_layer218 | tlCompat.RawStarGiftUnique_layer221 | tl.TypeStarGift
+    type TypeStarGift = tlCompat.RawStarGiftUnique_layer197 | tlCompat.RawStarGiftUnique_layer198 | tlCompat.RawStarGiftUnique_layer202 | tlCompat.RawStarGift_layer202 | tlCompat.RawStarGiftUnique_layer206 | tlCompat.RawStarGift_layer206 | tlCompat.RawStarGift_layer209 | tlCompat.RawStarGiftUnique_layer210 | tlCompat.RawStarGiftUnique_layer211 | tlCompat.RawStarGift_layer211 | tlCompat.RawStarGiftUnique_layer214 | tlCompat.RawStarGift_layer216 | tlCompat.RawStarGiftUnique_layer218 | tlCompat.RawStarGift_layer218 | tlCompat.RawStarGiftUnique_layer221 | tlCompat.RawStarGiftUnique_layer233 | tl.TypeStarGift
     type TypeEmojiStatus = tlCompat.RawEmojiStatus_layer197 | tlCompat.RawEmojiStatusUntil_layer214 | tl.TypeEmojiStatus
     type TypeMessageMedia = tlCompat.RawMessageMediaDocument_layer197 | tlCompat.RawMessageMediaDice_layer220 | tlCompat.RawMessageMediaPoll_layer223 | tlCompat.RawMessageMediaPhoto_layer223 | tl.TypeMessageMedia
     type TypeChatFull = tlCompat.RawChannelFull_layer197 | tlCompat.RawChannelFull_layer204 | tlCompat.RawChannelFull_layer211 | tlCompat.RawChannelFull_layer225 | tlCompat.RawChannelFull_layer231 | tl.TypeChatFull
-    type TypeMessageAction = tlCompat.RawMessageActionStarGiftUnique_layer197 | tlCompat.RawMessageActionStarGift_layer197 | tlCompat.RawMessageActionStarGiftUnique_layer202 | tlCompat.RawMessageActionPaidMessagesPrice_layer203 | tlCompat.RawMessageActionStarGiftUnique_layer210 | tlCompat.RawMessageActionStarGift_layer211 | tlCompat.RawMessageActionSetChatTheme_layer211 | tlCompat.RawMessageActionStarGiftUnique_layer214 | tlCompat.RawMessageActionStarGift_layer216 | tlCompat.RawMessageActionGiftCode_layer216 | tlCompat.RawMessageActionGiftPremium_layer216 | tlCompat.RawMessageActionStarGift_layer218 | tlCompat.RawMessageActionStarGiftUnique_layer221 | tlCompat.RawMessageActionStarGiftUnique_layer228 | tl.TypeMessageAction
-    type TypeUserFull = tlCompat.RawUserFull_layer199 | tlCompat.RawUserFull_layer200 | tlCompat.RawUserFull_layer209 | tlCompat.RawUserFull_layer210 | tlCompat.RawUserFull_layer211 | tlCompat.RawUserFull_layer214 | tlCompat.RawUserFull_layer223 | tlCompat.RawUserFull_layer231 | tl.TypeUserFull
+    type TypeMessageAction = tlCompat.RawMessageActionStarGiftUnique_layer197 | tlCompat.RawMessageActionStarGift_layer197 | tlCompat.RawMessageActionStarGiftUnique_layer202 | tlCompat.RawMessageActionPaidMessagesPrice_layer203 | tlCompat.RawMessageActionStarGiftUnique_layer210 | tlCompat.RawMessageActionStarGift_layer211 | tlCompat.RawMessageActionSetChatTheme_layer211 | tlCompat.RawMessageActionStarGiftUnique_layer214 | tlCompat.RawMessageActionStarGift_layer216 | tlCompat.RawMessageActionGiftCode_layer216 | tlCompat.RawMessageActionGiftPremium_layer216 | tlCompat.RawMessageActionStarGift_layer218 | tlCompat.RawMessageActionStarGiftUnique_layer221 | tlCompat.RawMessageActionStarGiftUnique_layer228 | tlCompat.RawMessageActionGramTransfer_layer233 | tl.TypeMessageAction
+    type TypeUserFull = tlCompat.RawUserFull_layer199 | tlCompat.RawUserFull_layer200 | tlCompat.RawUserFull_layer209 | tlCompat.RawUserFull_layer210 | tlCompat.RawUserFull_layer211 | tlCompat.RawUserFull_layer214 | tlCompat.RawUserFull_layer223 | tlCompat.RawUserFull_layer231 | tlCompat.RawUserFull_layer233 | tl.TypeUserFull
     type TypePremiumGiftOption = tlCompat.RawPremiumGiftOption_layer199
     type TypeUser = tlCompat.RawUser_layer199 | tlCompat.RawUser_layer216 | tlCompat.RawUser_layer227 | tl.TypeUser
     type TypeChat = tlCompat.RawChannel_layer199 | tlCompat.RawChannel_layer203 | tlCompat.RawChannel_layer216 | tlCompat.RawChannel_layer227 | tlCompat.RawChannel_layer231 | tl.TypeChat
@@ -3678,13 +3904,14 @@ export declare namespace tlCompat {
     type TypePollAnswerVoters = tlCompat.RawPollAnswerVoters_layer223 | tl.TypePollAnswerVoters
     type TypePoll = tlCompat.RawPoll_layer223 | tlCompat.RawPoll_layer224 | tl.TypePoll
     type TypePollAnswer = tlCompat.RawPollAnswer_layer223 | tl.TypePollAnswer
-    type TypePageBlock = tlCompat.RawPageBlockOrderedList_layer225 | tlCompat.RawPageBlockBlockquote_layer228 | tl.TypePageBlock
+    type TypePageBlock = tlCompat.RawPageBlockOrderedList_layer225 | tlCompat.RawPageBlockBlockquote_layer228 | tlCompat.RawPageBlockBlockquoteBlocks_layer233 | tl.TypePageBlock
     type TypePageListOrderedItem = tlCompat.RawPageListOrderedItemBlocks_layer225 | tlCompat.RawPageListOrderedItemText_layer225 | tl.TypePageListOrderedItem
     type TypePageListItem = tlCompat.RawPageListItemBlocks_layer225 | tlCompat.RawPageListItemText_layer225 | tl.TypePageListItem
     type TypeBotCommand = tlCompat.RawBotCommand_layer227 | tl.TypeBotCommand
     type TypeReplyMarkup = tlCompat.RawReplyInlineMarkup_layer228 | tl.TypeReplyMarkup
     type TypeBotVerification = tlCompat.RawBotVerification_layer229 | tl.TypeBotVerification
     type TypeBotVerifierSettings = tlCompat.RawBotVerifierSettings_layer229 | tl.TypeBotVerifierSettings
+    type TypePeerSettings = tlCompat.RawPeerSettings_layer233 | tl.TypePeerSettings
 
     type TlObject =
         | tlCompat.RawStarGiftUnique_layer197
@@ -3817,5 +4044,10 @@ export declare namespace tlCompat {
         | tlCompat.RawChannel_layer231
         | tlCompat.RawChannelFull_layer231
         | tlCompat.RawMessageReplyHeader_layer231
+        | tlCompat.RawUserFull_layer233
+        | tlCompat.RawStarGiftUnique_layer233
+        | tlCompat.RawPageBlockBlockquoteBlocks_layer233
+        | tlCompat.RawPeerSettings_layer233
+        | tlCompat.RawMessageActionGramTransfer_layer233
         | tl.TlObject
 }
