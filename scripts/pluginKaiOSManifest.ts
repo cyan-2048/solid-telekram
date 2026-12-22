@@ -67,6 +67,10 @@ export function pluginKaiOSManifest(): RsbuildPlugin {
 						manifest.b2g_features.version = (isKai3 ? "3" : "4") + appVersion.slice(1);
 					}
 
+					if (isKai4) {
+						manifest.id = "telekram-solid-kai4"
+					}
+
 					const manifestJSON = JSON.stringify(manifest);
 
 					compilation.emitAsset(
